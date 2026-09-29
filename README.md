@@ -2,23 +2,23 @@
 
 
 
-![MATLAB_Image_processing_app](https://socialify.git.ci/walidbosso/MATLAB_Image_processing_app/image?description=1&font=Source%20Code%20Pro&forks=1&issues=1&language=1&name=1&owner=1&pattern=Formal%20Invitation&pulls=1&stargazers=1&theme=Auto)
+![matlab-image-processing](https://socialify.git.ci/danield36/matlab-image-processing/image?description=1&font=Source%20Code%20Pro&forks=1&issues=1&language=1&name=1&owner=1&pattern=Formal%20Invitation&pulls=1&stargazers=1&theme=Auto)
 
 
 <p align="center">
-<a href="https://github.com/walidbosso/MATLAB_Image_processing_app">
+<a href="https://github.com/danield36/matlab-image-processing">
 <img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/> </a>
 </p>
 <div align="center">
   
-  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=walidbosso&data=followers,repositories,stars,commits&theme=nautilus)](https://github.com/walidbosso/MATLAB_Image_processing_app)
+  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=danield36&data=followers,repositories,stars,commits&theme=nautilus)](https://github.com/danield36/matlab-image-processing)
 
   <p align="center">
-<a href="https://github.com/walidbosso/MATLAB_Image_processing_app">
-<img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fwalidbosso%2FMATLAB_Image_processing_app&label=Project%20views&countColor=%23263759&style=flat-square&labelStyle=none" /></a>
+<a href="https://github.com/danield36/matlab-image-processing">
+<img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fdanield36%2Fmatlab-image-processing&label=Project%20views&countColor=%23263759&style=flat-square&labelStyle=none" /></a>
 </p>
 
-<a href="https://github.com/walidbosso/MATLAB_Image_processing_app">
+<a href="https://github.com/danield36/matlab-image-processing">
   <img src="https://raw.githubusercontent.com/khoa083/khoa/main/Khoa_ne/img/Rainbow.gif" width="60%"/>
   <a/>
 </a>
@@ -68,15 +68,11 @@ Join us in this odyssey where pixels transform into masterpieces, and algorithms
 
 
 
-- Contact me in [LinkedIn](https://www.linkedin.com/in/walidbosso) for questions. 
+- Contact me in [LinkedIn](https://www.linkedin.com/in/danield36) for questions. 
 
 <br>
 
 <div align="center">
-  
-----------------------
-> >  <br/> &copy; *by Walid BOUSSOU*   🇲🇦 😄 <br/>  
-----------------------
 
 <details>
 
@@ -87,7 +83,7 @@ Join us in this odyssey where pixels transform into masterpieces, and algorithms
 
 <div align="center">
 
-[![Stargazers repo roster for @walidbosso/MATLAB_Image_processing_app](http://reporoster.com/stars/dark/walidbosso/MATLAB_Image_processing_app)](https://github.com/walidbosso/MATLAB_Image_processing_app/stargazers)
+[![Stargazers repo roster for @danield36/matlab-image-processing](http://reporoster.com/stars/dark/danield36/matlab-image-processing)](https://github.com/danield36/matlab-image-processing/stargazers)
 
 
 
@@ -97,14 +93,14 @@ Join us in this odyssey where pixels transform into masterpieces, and algorithms
 
 <div align="center" >
 
-[![Forkers repo roster for @walidbosso/MATLAB_Image_processing_app](http://reporoster.com/forks/dark/walidbosso/MATLAB_Image_processing_app)](https://github.com/walidbosso/MATLAB_Image_processing_app/network/members)
+[![Forkers repo roster for @danield36/matlab-image-processing](http://reporoster.com/forks/dark/danield36/matlab-image-processing)](https://github.com/danield36/matlab-image-processing/network/members)
 
 </div>
 
 ## Contributors
 
-<a href = "https://github.com/walidbosso">
-  <img src = "https://contrib.rocks/image?repo=walidbosso/MATLAB_Image_processing_app"/>
+<a href = "https://github.com/danield36">
+  <img src = "https://contrib.rocks/image?repo=danield36/matlab-image-processing"/>
 </a>
 
 
@@ -116,30 +112,30 @@ Join us in this odyssey where pixels transform into masterpieces, and algorithms
 <div align="center">
 
 
-![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/walidbosso/MATLAB_Image_processing_app?style=social)
+![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/danield36/matlab-image-processing?style=social)
 
 </div>
 <div align="center">
 
-![GitHub License](https://img.shields.io/github/license/walidbosso/MATLAB_Image_processing_app?style=social)
+![GitHub License](https://img.shields.io/github/license/danield36/matlab-image-processing?style=social)
 
 
  <p align="center">
-<a href="https://www.buymeacoffee.com/walidbosso"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=walidbosso&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=ffffff&coffee_colour=FFDF00" title="☕ This will motivate me to continue on creating more open source codes "/></a>
+<a href="https://www.buymeacoffee.com/danield36"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=danield36&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=ffffff&coffee_colour=FFDF00" title="☕ This will motivate me to continue on creating more open source codes "/></a>
 </p>
 
 </div>
 
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/border.gif" width="100%"/>
+<a href = "https://github.com/danield36">
+  <img src = "https://github.com/danield36/Python-GUI/blob/main/border.gif" width="100%"/>
 </a>
 
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/ciber-coding.gif" width="100%"/>
+<a href = "https://github.com/danield36">
+  <img src = "https://github.com/danield36/Python-GUI/blob/main/ciber-coding.gif" width="100%"/>
 </a>
 
-<a href = "https://github.com/walidbosso">
-  <img src = "https://github.com/walidbosso/Python-GUI/blob/main/border.gif" width="100%"/>
+<a href = "https://github.com/danield36">
+  <img src = "https://github.com/danield36/Python-GUI/blob/main/border.gif" width="100%"/>
 </a>
 
 𝚂𝚑𝚘𝚠 𝚜𝚘𝚖𝚎 💙 𝚋𝚢 𝚜𝚝𝚊𝚛𝚛𝚒𝚗𝚐 ⭐ 𝚝𝚑𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚢!
